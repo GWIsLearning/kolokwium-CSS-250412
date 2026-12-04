@@ -69,3 +69,9 @@ header{
     flex-direction: column;
     align-items: center;
 }
+#ServSect > .container{
+        display: flex;
+    flex-flow: row wrap;
+    align-items: center;
+    justify-content: space-between;
+}
