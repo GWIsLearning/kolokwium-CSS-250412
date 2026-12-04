@@ -2,6 +2,7 @@ html{
     font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
     font-size: medium;
     font-weight: normal;
+    text-decoration: none;
 }
 #NavBar{
     position: sticky;
@@ -24,4 +25,7 @@ html{
 }
 .NavBar-button:hover, .NavBar-button:active{
     color: #ffc800;
+}
+#startbootstrap{
+    max-width: 100%;
 }
