@@ -64,3 +64,8 @@ header{
     height: 35%;
     justify-self: flex-start;
 }
+#ServSect{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
