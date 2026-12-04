@@ -32,19 +32,25 @@ header{
     align-items: center;
 }
 .container{
+    position: relative;
     width: 100%;
     display: flex;
 }
 .container > .container{
-    width: 100%;
     display: flex;
     justify-content: flex-end;
     align-items: center;
     flex-flow: row wrap;
 }
+#PortSect > .container{
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: space-between;
+    align-items: center;
+}
 img{
-    width: 100%;
-    height: 100%;
+    width: 35em;
+    height: 35em;
 }
 .NavBar-button{
     text-transform: uppercase;
